@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VideoGrab — Romulus Augustus Lab</title>
+<style>
+  :root{--bg:#0d0f14;--card:#171b24;--fg:#eef1f8;--muted:#9fa9bd;--accent:#a78bfa;--good:#6ee7a8;--line:#282e3b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  header{padding:26px 20px;border-bottom:1px solid var(--line)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  .brand{font-size:22px;font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}
+  .hero{padding:70px 20px 40px;text-align:center}
+  h1{font-size:clamp(34px,6vw,60px);line-height:1.12;margin:0 0 18px}
+  .hero p{color:var(--muted);font-size:19px;max-width:700px;margin:0 auto 30px}
+  .btn{display:inline-block;padding:14px 22px;margin:6px;border-radius:11px;text-decoration:none;font-weight:700;background:var(--accent);color:#160d2b}
+  .btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+  .btn.win{background:var(--good);color:#062719}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;padding:0 20px 45px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);margin:0}
+  section{padding:10px 20px 50px}h2{font-size:28px;margin:0 0 14px}
+  table{width:100%;border-collapse:collapse}th,td{padding:12px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--accent)}
+  pre{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;color:#dbe4ff}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace}
+  a{color:var(--accent)}.warn{color:#ffcf70}
+  footer{border-top:1px solid var(--line);padding:26px 20px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">VideoGrab · <span>Romulus Augustus Lab</span></div></div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Скачай что угодно.<br>Без лишних вопросов.</h1>
+  <p>Локальный загрузчик видео и MP3 для macOS и Windows. Вставь ссылку — файл появится в папке. Честный прогресс, 7 языков, всё уже внутри.</p>
+  <a class="btn" href="https://github.com/icareua-max/RomulusVideoGrab/releases/latest/download/VideoGrab-Romulus-Augustus-Lab-1.0-Intel.dmg">macOS Intel</a>
+  <a class="btn" href="https://github.com/icareua-max/RomulusVideoGrab/releases/latest/download/VideoGrab-Romulus-Augustus-Lab-1.0-AppleSilicon.dmg">macOS Apple Silicon</a>
+  <a class="btn win" href="https://github.com/icareua-max/RomulusVideoGrab/releases/latest/download/VideoGrab-Romulus-Augustus-Lab-1.0-Windows.zip">Windows 8 / 10 / 11</a>
+</div></div>
+
+<div class="wrap grid">
+  <div class="card"><h3>Честный прогресс</h3><p>Секунды ожидания, МБ из МБ, скорость и оставшееся время. Медленный CDN больше не похож на зависание.</p></div>
+  <div class="card"><h3>7 языков</h3><p>Русский, английский, китайский, хинди, испанский, немецкий, французский — выбор запоминается.</p></div>
+  <div class="card"><h3>Видео и MP3</h3><p>Качество от 360p до 2160p или «Лучшее», своя папка назначения, кнопки «Открыть файл» и «Повторить».</p></div>
+  <div class="card"><h3>Приватно</h3><p>Локальный инструмент: никакие данные не уходят на сервер разработчика.</p></div>
+</div>
+
+<section class="wrap">
+  <h2>Поддерживаемые системы</h2>
+  <table>
+    <tr><th>Система</th><th>Статус</th></tr>
+    <tr><td>macOS 13+ Intel (x86_64)</td><td>✅ Нативная сборка</td></tr>
+    <tr><td>macOS 13+ Apple Silicon (arm64)</td><td>✅ Нативная сборка</td></tr>
+    <tr><td>Windows 11 / 10 x64</td><td>✅ Полностью</td></tr>
+    <tr><td>Windows 8 / 8.1 x64</td><td>✅ Поддерживается (.NET Framework 4.x)</td></tr>
+  </table>
+</section>
+
+<section class="wrap">
+  <h2>Установка</h2>
+  <h3>macOS</h3>
+  <p>Откройте DMG, перетащите приложение в «Программы». При первом запуске:</p>
+  <pre><code>xattr -dr com.apple.quarantine "/Applications/VideoGrab.app"</code></pre>
+  <h3>Windows</h3>
+  <p>Распакуйте ZIP и дважды щёлкните <code>install.cmd</code>. Ярлык появится в меню «Пуск», права администратора не нужны.</p>
+  <p class="warn">Приложения подписаны ad-hoc (macOS) и не имеют Developer ID / сертификата Windows. При переносе через интернет снимите блокировку: на macOS — командой выше, на Windows — «Свойства» → «Разблокировать».</p>
+</section>
+
+<footer><div class="wrap">
+  Romulus Augustus Lab · VideoGrab v1.0 · yt-dlp (Unlicense) и FFmpeg (GPL) внутри.
+  <br><a href="https://github.com/icareua-max/RomulusVideoGrab">Исходники и все файлы на GitHub</a>
+</div></footer>
+</body>
+</html>
